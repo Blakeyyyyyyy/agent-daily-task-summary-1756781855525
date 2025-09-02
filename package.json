@@ -1,0 +1,15 @@
+{
+  "name": "daily-task-summary-agent",
+  "version": "1.0.0",
+  "description": "Analyzes team tasks and sends daily summaries with performance scores",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "airtable": "^0.12.2",
+    "nodemailer": "^6.9.7",
+    "node-cron": "^3.0.2"
+  }
+}
